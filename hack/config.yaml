@@ -1,0 +1,21 @@
+
+# CLI tool, only in development environment.
+# https://goframe.org/docs/cli
+gfcli:
+  gen:
+    dao:
+      - link: "pgsql:dev:devpass@tcp(localhost:5432)/learn_hub_db?sslmode=disable&timezone=Asia/Shanghai"
+        descriptionTag: true
+
+    enums:
+      src:  "./"
+      path: "internal/boot/boot_enums.go"
+      prefixes: 
+        - github.com/gogf
+        - learn-hub-api
+     
+
+  docker:
+    build: "-a amd64 -s linux -p temp -ew"
+    tagPrefixes:
+      - my.image.pub/my-app
