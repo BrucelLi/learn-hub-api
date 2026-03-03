@@ -6,6 +6,4 @@ import (
 	_ "learn-hub-api/internal/bootstrap"
 )
 
-func main() {
-
-}
+func main() {}

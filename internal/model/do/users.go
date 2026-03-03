@@ -21,6 +21,7 @@ type Users struct {
 	Sex          interface{} // 用户性别，1=男，2=女，3=未指定（默认）
 	PasswordHash interface{} // 用户密码的哈希值
 	Status       interface{} // 用户状态，1：启用；2: 禁用；3: 注销
+	OrgId        interface{} // 所属组织ID
 	CreatedAt    *gtime.Time // 创建时间，默认为当前时间
 	UpdatedAt    *gtime.Time // 更新时间，默认为当前时间
 	DeletedAt    *gtime.Time // 删除时间

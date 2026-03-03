@@ -9,6 +9,8 @@ import (
 	"github.com/gogf/gf/v2/os/gctx"
 
 	_ "learn-hub-api/internal/boot"
+	_ "learn-hub-api/internal/logic"
+
 	// import pgsql
 	_ "github.com/gogf/gf/contrib/drivers/pgsql/v2"
 	// import redis
@@ -33,7 +35,7 @@ func init() {
 	}
 	ctx := gctx.GetInitCtx()
 
-	lang := g.Cfg().MustGet(ctx, "local.lang").String()
+	lang := g.Cfg().MustGet(ctx, "i18n.local.lang").String()
 	g.I18n().SetLanguage(lang)
 
 	// test db connect

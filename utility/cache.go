@@ -10,7 +10,7 @@ import (
 func GetRedisCache() *gcache.Cache {
 	var (
 		ctx          = gctx.New()
-		address, err = g.Cfg().Get(ctx, "redis.address")
+		address, _   = g.Cfg().Get(ctx, "redis.address")
 		cache        = gcache.New()
 		redisConfig  = &gredis.Config{
 			Address: address.String(),

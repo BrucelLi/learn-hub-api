@@ -19,6 +19,7 @@ type Users struct {
 	Sex          int         `json:"sex"          orm:"sex"           description:"用户性别，1=男，2=女，3=未指定（默认）"` // 用户性别，1=男，2=女，3=未指定（默认）
 	PasswordHash string      `json:"passwordHash" orm:"password_hash" description:"用户密码的哈希值"`               // 用户密码的哈希值
 	Status       int         `json:"status"       orm:"status"        description:"用户状态，1：启用；2: 禁用；3: 注销"`  // 用户状态，1：启用；2: 禁用；3: 注销
+	OrgId        *int64      `json:"orgId"        orm:"org_id"        description:"所属组织ID"`               // 所属组织ID
 	CreatedAt    *gtime.Time `json:"createdAt"    orm:"created_at"    description:"创建时间，默认为当前时间"`           // 创建时间，默认为当前时间
 	UpdatedAt    *gtime.Time `json:"updatedAt"    orm:"updated_at"    description:"更新时间，默认为当前时间"`           // 更新时间，默认为当前时间
 	DeletedAt    *gtime.Time `json:"deletedAt"    orm:"deleted_at"    description:"删除时间"`                   // 删除时间
